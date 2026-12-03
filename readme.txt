@@ -1,6 +1,6 @@
 === Tiers - Tiered Pricing for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, volume pricing, quantity discount, bulk pricing, tiered pricing
+Tags: tiered pricing, quantity discount, bulk discount, bulk pricing, volume pricing
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
