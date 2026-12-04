@@ -62,6 +62,7 @@ final class Settings implements HasHooks {
 		// options.php checks manage_options unless the group says otherwise; the screen is for shop managers.
 		add_filter( 'option_page_capability_' . self::PAGE, static fn (): string => 'manage_woocommerce' );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_admin_assets' ) );
+		add_action( 'admin_init', array( $this, 'add_privacy_policy_content' ) );
 		$this->proUpsell()->registerHooks();
 	}
 
@@ -623,5 +624,27 @@ final class Settings implements HasHooks {
 		}
 
 		return $sanitized;
+	}
+
+	/**
+	 * Add a pointer to the plugin's privacy notice to the Privacy Policy guide.
+	 */
+	public function add_privacy_policy_content(): void {
+		if ( ! function_exists( 'wp_add_privacy_policy_content' ) ) {
+			return;
+		}
+
+		wp_add_privacy_policy_content(
+			'Tiers - Tiered Pricing for WooCommerce',
+			wp_kses_post(
+				wpautop(
+					sprintf(
+						/* translators: %s: link to the privacy notice */
+						__( 'What this plugin stores and sends is described at %s.', 'plogins-tiers' ),
+						'<a href="https://plogins.com/plogins-tiers/privacy/">plogins.com/plogins-tiers/privacy/</a>'
+					)
+				)
+			)
+		);
 	}
 }

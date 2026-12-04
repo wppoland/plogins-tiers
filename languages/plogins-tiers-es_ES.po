@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Plugins - Tiers &#8211; Tiered Pricing for WooCommerce - "
 "Stable (latest release)\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-tiers\n"
-"POT-Creation-Date: 2026-10-29T13:39:39+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:48:46+00:00\n"
 "PO-Revision-Date: 2026-07-28 18:46:23+0000\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -458,6 +458,12 @@ msgstr "volumen"
 msgctxt "block keyword"
 msgid "quantity"
 msgstr "cantidad"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:643
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Product ID (0 = current product)"
 #~ msgstr "ID de producto (0 = producto actual)"
