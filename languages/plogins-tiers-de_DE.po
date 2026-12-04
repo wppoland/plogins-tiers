@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tiers - Tiered Pricing for WooCommerce 0.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-tiers\n"
-"POT-Creation-Date: 2026-10-29T13:39:39+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:48:46+00:00\n"
 "PO-Revision-Date: 2026-07-07 00:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -453,6 +453,12 @@ msgstr "menge"
 msgctxt "block keyword"
 msgid "quantity"
 msgstr "Menge"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:643
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Product ID (0 = current product)"
 #~ msgstr "Produkt-ID (0 = aktuelles Produkt)"

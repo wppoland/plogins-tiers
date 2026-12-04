@@ -147,6 +147,12 @@ Tiers is developed in the open. The PHP, JS, and CSS you install are the same fi
 
 Plogins Tiers is fully translatable and ships the `plogins-tiers.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Tiers stores its pricing tiers and settings in one WordPress option and nothing about shoppers; it sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/plogins-tiers/privacy/](https://plogins.com/plogins-tiers/privacy/)
+
 == Changelog ==
 
 = 1.1.14 =
