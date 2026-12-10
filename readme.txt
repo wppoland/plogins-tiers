@@ -4,7 +4,7 @@ Tags: tiered pricing, quantity discount, bulk discount, bulk pricing, volume pri
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.14
+Stable tag: 1.1.15
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,9 @@ Tiers stores its pricing tiers and settings in one WordPress option and nothing 
 Full details: [plogins.com/plogins-tiers/privacy/](https://plogins.com/plogins-tiers/privacy/)
 
 == Changelog ==
+
+= 1.1.15 =
+* Privacy notice: readme privacy section and a pointer in the WordPress privacy policy guide.
 
 = 1.1.14 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
