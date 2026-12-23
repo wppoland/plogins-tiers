@@ -644,7 +644,15 @@ final class TiersService implements HasHooks {
 	private function resolve_product( int $product_id ): ?\WC_Product {
 		if ( $product_id > 0 ) {
 			$product = wc_get_product( $product_id );
-			return $product instanceof \WC_Product ? $product : null;
+			if ( ! $product instanceof \WC_Product ) {
+				return null;
+			}
+			// An explicit ID must not reveal prices of drafts, private or password-protected products.
+			$parent_id = $product->get_parent_id() ? $product->get_parent_id() : $product->get_id();
+			$readable  = 'publish' === get_post_status( $parent_id )
+				? ! post_password_required( $parent_id )
+				: current_user_can( 'read_post', $parent_id );
+			return $readable ? $product : null;
 		}
 
 		global $product;

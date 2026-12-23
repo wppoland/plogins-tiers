@@ -4,7 +4,7 @@ Tags: tiered pricing, quantity discount, bulk discount, bulk pricing, volume pri
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.14
+Stable tag: 1.1.15
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -155,6 +155,9 @@ Full details: [plogins.com/plogins-tiers/privacy/](https://plogins.com/plogins-t
 
 == Changelog ==
 
+= 1.1.15 =
+* Security (low): the tiers table shortcode and block, given a product ID, showed prices of draft, private or password-protected products to logged-in contributors and to visitors of the post they were placed in.
+
 = 1.1.14 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
 
@@ -292,3 +295,8 @@ Full details: [plogins.com/plogins-tiers/privacy/](https://plogins.com/plogins-t
 
 = 0.1.0 =
 * Initial release: global volume pricing tiers, server-rendered pricing table on product pages, admin tier builder, `tiers/product_tiers` filter for PRO overrides. No jQuery, no layout shift, WCAG 2.2 AA.
+
+== Upgrade Notice ==
+
+= 1.1.15 =
+Security release. Default installs were exposed only where a tiers table or block names a product ID; nothing beyond updating is needed.
